@@ -1,6 +1,6 @@
 {
   "name": "git-repos",
-  "version": "1.2.11",
+  "version": "1.2.12",
   "description": "Find all the git repositories in a specified directory, recursively.",
   "main": "lib/index.js",
   "directories": {
